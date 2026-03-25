@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Forest Defense - Protótipo Arcade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Proteja a Árvore Ancestral do Espírito da Floresta contra as serras elétricas neste protótipo arcade emocionante.">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div class="stat-box">
+                <div class="stat-label">SAÚDE DA FLORESTA</div>
+                <div class="progress-bar-bg">
+                    <div id="health-bar" class="progress-bar-fill"></div>
+                </div>
+                <div id="health-text" class="stat-value">100</div>
+            </div>
+            
+            <div class="stat-box">
+                <div class="stat-label">PONTUAÇÃO</div>
+                <div id="score-text" class="stat-value">0</div>
+            </div>
+        </div>
+
+        <div id="joystick-container">
+            <div id="joystick-base">
+                <div id="joystick-stick"></div>
+            </div>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <div class="overlay-content">
+                <h1>FIM DE JOGO</h1>
+                <p>A floresta foi consumida...</p>
+                <div class="final-score">Pontuação Final: <span id="final-score-value">0</span></div>
+                <button id="restart-btn">Tentar Novamente</button>
+            </div>
+        </div>
+
+        <div id="start-screen" class="overlay">
+            <div class="overlay-content">
+                <h1>FOREST DEFENSE</h1>
+                <p>Proteja a Árvore Ancestral</p>
+                <ul class="instructions">
+                    <li>Use o joystick para mover o Espírito da Floresta</li>
+                    <li>Colida com as Serras Elétricas para destruí-las</li>
+                    <li>Colete Gotas de Água para curar a floresta</li>
+                    <li>Não deixe as serras tocarem na Árvore Central!</li>
+                </ul>
+                <button id="start-btn">INICIAR JOGO</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
